@@ -1,0 +1,14 @@
+{
+  "name": "cc-sdd-custom",
+  "version": "1.0.0",
+  "description": "Wrapper around cc-sdd with custom slash commands, agents, and templates",
+  "type": "module",
+  "bin": {
+    "cc-sdd-custom": "./bin/cc-sdd-custom.mjs"
+  },
+  "files": [
+    "bin/",
+    "templates/"
+  ],
+  "license": "MIT"
+}
